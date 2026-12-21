@@ -29,8 +29,8 @@
     "legacy_csv": {
       "url": "/medical/drugs/medicine_data_2.csv",
       "format": "csv",
-      "bytes": 32061801,
-      "sha256": "f89c1cdea39c615151201f15a99082e83c1aac0cd41a742d0f0c3a511c87a2d7"
+      "bytes": 31807827,
+      "sha256": "c9de0182474f652b7790a85bf534d0df9bd814575fcbda7109696d0fb3bec042"
     }
   }
 }

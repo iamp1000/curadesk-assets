@@ -1,5 +1,7 @@
 /manifest.json
   Cache-Control: public, max-age=60
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
 
 /medical/drugs/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
