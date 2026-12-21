@@ -43,6 +43,20 @@ curadesk-assets/
 
 `["external_id", "name", "composition", "manufacturer", "price", "pack_size", "medicine_type", "dosage_form", "primary_strength", "therapeutic_class", "is_discontinued", "clinical_priority"]`
 
+## Fonts
+
+| Path | Size | Usage |
+| --- | --- | --- |
+| `website/fonts/dx-display-400_900-normal.woff2` | 88.0 KB | Marketing homepage display font |
+| `website/fonts/dx-serif-400-normal.woff2` | 20.5 KB | Marketing homepage serif font |
+| `website/fonts/dx-serif-400-italic.woff2` | 21.6 KB | Marketing homepage serif italic |
+| `frontend/fonts/bricolage-500_800-normal.woff2` | 40.3 KB | App display font |
+| `frontend/fonts/switzer-400-normal.woff2` | 16.3 KB | App body font (400) |
+| `frontend/fonts/switzer-500-normal.woff2` | 19.1 KB | App body font (500) |
+| `frontend/fonts/switzer-600-normal.woff2` | 19.2 KB | App body font (600) |
+
+*(Proprietary Apple `SF-Pro-*.otf` files are intentionally excluded from this public repository.)*
+
 ## Delivery Architecture
 
 - **Primary (Client):** IndexedDB + in-memory cache in the Curadesk web app, checking `/manifest.json` (`max-age=60`) and `/medical/drugs/latest.json` for dataset version/checksum updates.

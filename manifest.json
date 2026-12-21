@@ -10,5 +10,18 @@
       "enrichedCsvGzUrl": "/medical/drugs/indian_pharma_catalog.csv.gz",
       "legacyCsvUrl": "/medical/drugs/medicine_data_2.csv"
     }
+  },
+  "fonts": {
+    "website": [
+      "/website/fonts/dx-display-400_900-normal.woff2",
+      "/website/fonts/dx-serif-400-normal.woff2",
+      "/website/fonts/dx-serif-400-italic.woff2"
+    ],
+    "frontend": [
+      "/frontend/fonts/bricolage-500_800-normal.woff2",
+      "/frontend/fonts/switzer-400-normal.woff2",
+      "/frontend/fonts/switzer-500-normal.woff2",
+      "/frontend/fonts/switzer-600-normal.woff2"
+    ]
   }
 }
