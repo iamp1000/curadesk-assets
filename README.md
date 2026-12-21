@@ -14,6 +14,9 @@ curadesk-assets/
 ├── medical/
 │   ├── drugs/
 │   │   ├── latest.json
+│   │   ├── brands/
+│   │   │   ├── index.json
+│   │   │   └── a.json .. z.json, other.json
 │   │   ├── brands.json.gz
 │   │   ├── generics.json
 │   │   ├── indian_pharma_catalog.csv.gz
@@ -36,6 +39,7 @@ All files stay under Cloudflare Pages' **25 MiB per-file limit**.
 | File | Rows / Items | Format | Size | Notes |
 | --- | --- | --- | --- | --- |
 | `latest.json` | — | JSON | < 2 KB | Metadata, counts, URLs, byte sizes, SHA-256 checksums |
+| `brands/index.json` + `brands/{a..z,other}.json` | 249,751 | 27 JSON shards | 0.00–4.06 MB each | Prefix-sharded drug lookup (largest shard `a.json` = 4.06 MB raw) |
 | `brands.json.gz` | 249,751 | gzipped columnar JSON | 7.02 MB | Compact `{ columns, count, rows }` (40.23 MB uncompressed) |
 | `generics.json` | 11,796 | JSON array | 0.40 MB | Sorted unique active compositions |
 | `indian_pharma_catalog.csv.gz` | 249,751 | gzipped CSV | 17.48 MB | Enriched Indian pharmaceutical catalog |

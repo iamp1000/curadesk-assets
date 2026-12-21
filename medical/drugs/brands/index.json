@@ -1,0 +1,184 @@
+{
+  "version": "1.1.0",
+  "generated_at": "2026-12-21T10:31:07Z",
+  "columns": [
+    "external_id",
+    "name",
+    "composition",
+    "manufacturer",
+    "price",
+    "pack_size",
+    "medicine_type",
+    "dosage_form",
+    "primary_strength",
+    "therapeutic_class",
+    "is_discontinued",
+    "clinical_priority"
+  ],
+  "total_rows": 249751,
+  "shard_count": 27,
+  "shards": {
+    "a": {
+      "url": "/medical/drugs/brands/a.json",
+      "count": 25270,
+      "bytes": 4255445,
+      "sha256": "db3956654594903512fbd98645823f8094578a7ff3ae4fc49714a721acd55d54"
+    },
+    "b": {
+      "url": "/medical/drugs/brands/b.json",
+      "count": 8033,
+      "bytes": 1349722,
+      "sha256": "8ad321b305872e4acd948f9e20c2c0e3bee1cadb2f8d1cbcce2991ddfa463c27"
+    },
+    "c": {
+      "url": "/medical/drugs/brands/c.json",
+      "count": 23928,
+      "bytes": 4063320,
+      "sha256": "6088743c248fe5f6d74c99ee6901d1172fd4d91e6b754e553e69cdad6f2cd35d"
+    },
+    "d": {
+      "url": "/medical/drugs/brands/d.json",
+      "count": 13909,
+      "bytes": 2332378,
+      "sha256": "13497b0ac5b3cabdc8dc866951220446dc76ef44fd34315f09326f0ff7164434"
+    },
+    "e": {
+      "url": "/medical/drugs/brands/e.json",
+      "count": 11561,
+      "bytes": 1927293,
+      "sha256": "f6eda8c2b669866f3e216bd1a2d4a0bf288d1698861839a77afcb171541a59dd"
+    },
+    "f": {
+      "url": "/medical/drugs/brands/f.json",
+      "count": 9993,
+      "bytes": 1650698,
+      "sha256": "09fc537d8db9b28a4720202310cb80aeae37a2685639aac7f949927ca67036ca"
+    },
+    "g": {
+      "url": "/medical/drugs/brands/g.json",
+      "count": 9328,
+      "bytes": 1614198,
+      "sha256": "6df0a1c89ba12777be731c92a3885550d3b53caefb989fd1df8607b627bf7398"
+    },
+    "h": {
+      "url": "/medical/drugs/brands/h.json",
+      "count": 3992,
+      "bytes": 671267,
+      "sha256": "0f456b733d468ee7e93b4e0f420e79fa47e7868d76798c9f993237f569ad428a"
+    },
+    "i": {
+      "url": "/medical/drugs/brands/i.json",
+      "count": 6008,
+      "bytes": 996174,
+      "sha256": "7acba6a6f81b24dc60101738477fdf96ff5e6a608aa8052a2e72ca06346e8267"
+    },
+    "j": {
+      "url": "/medical/drugs/brands/j.json",
+      "count": 1742,
+      "bytes": 301611,
+      "sha256": "496f7d300f1110d0d1d26587cb347cd0ecaa66d66379cd16e8108815afba51bd"
+    },
+    "k": {
+      "url": "/medical/drugs/brands/k.json",
+      "count": 5068,
+      "bytes": 864066,
+      "sha256": "1e65597b3638b97a646dba972e8b1a6e10d62311531fdbdb259b535673befcf3"
+    },
+    "l": {
+      "url": "/medical/drugs/brands/l.json",
+      "count": 12165,
+      "bytes": 2002382,
+      "sha256": "f9f8479d375410f87275b54fb5103ee3ad728f2843c5dcfeb9774c6356250989"
+    },
+    "m": {
+      "url": "/medical/drugs/brands/m.json",
+      "count": 16593,
+      "bytes": 2854432,
+      "sha256": "0bb7d1aa8e7394e883bae6646f4e46b606b471c334720433c947646493953c6b"
+    },
+    "n": {
+      "url": "/medical/drugs/brands/n.json",
+      "count": 11210,
+      "bytes": 1907432,
+      "sha256": "132732f6a2b3647b5f0007a8e06bd483ce387f87cecaedc788bade515833e425"
+    },
+    "o": {
+      "url": "/medical/drugs/brands/o.json",
+      "count": 11743,
+      "bytes": 1960655,
+      "sha256": "5429870bd0852a6729ab9da1029d84f5cf92df90f2f95f55079c004629bb71e8"
+    },
+    "other": {
+      "url": "/medical/drugs/brands/other.json",
+      "count": 12,
+      "bytes": 2231,
+      "sha256": "217ec2a4b99cde5e3b828093a0b264383480aa44e3adc38baed57ab1e7eb151f"
+    },
+    "p": {
+      "url": "/medical/drugs/brands/p.json",
+      "count": 9160,
+      "bytes": 1544278,
+      "sha256": "2147b04ac893ecc95f938952e5ac92555de8544d58e808c733a3165bed9fe842"
+    },
+    "q": {
+      "url": "/medical/drugs/brands/q.json",
+      "count": 1281,
+      "bytes": 212173,
+      "sha256": "6f5f73ecdcb956c6de56b86e0df1ce1ce7f7b0f737ab0c5cd3d906963c49ffaf"
+    },
+    "r": {
+      "url": "/medical/drugs/brands/r.json",
+      "count": 15163,
+      "bytes": 2568509,
+      "sha256": "76f9e0d5e3a74900011fdac0e7cca742b55a64cc8bf8882ac7cb966e2ea43940"
+    },
+    "s": {
+      "url": "/medical/drugs/brands/s.json",
+      "count": 15018,
+      "bytes": 2568286,
+      "sha256": "54fafeb68bff09818e7484762d3e5ec59db55e13580aa7962ee3571d015c491d"
+    },
+    "t": {
+      "url": "/medical/drugs/brands/t.json",
+      "count": 15155,
+      "bytes": 2596562,
+      "sha256": "fc6fba98781a4dcbe54a91bb2bb0a90de653ce4e28f4037d337e0fd2bb1bd44e"
+    },
+    "u": {
+      "url": "/medical/drugs/brands/u.json",
+      "count": 2973,
+      "bytes": 499161,
+      "sha256": "0fc60cb8f87bad3e41d87a1faaa62e45ba6aca1f45506cb502d95d5cc8dd5023"
+    },
+    "v": {
+      "url": "/medical/drugs/brands/v.json",
+      "count": 8086,
+      "bytes": 1355050,
+      "sha256": "ec24702e4113151b56ca49d309d8448ef1ed39fc9c11d2429133ce427ec08879"
+    },
+    "w": {
+      "url": "/medical/drugs/brands/w.json",
+      "count": 2328,
+      "bytes": 401134,
+      "sha256": "af7b275e9379a6f6c07901a75b416e6a7209249b4eb38d951742a28e1d6fd33c"
+    },
+    "x": {
+      "url": "/medical/drugs/brands/x.json",
+      "count": 1954,
+      "bytes": 331625,
+      "sha256": "516eff772de105ca8c07e0f71d8ca9f956b32a147c6c636d62a4bf7828dcfbde"
+    },
+    "y": {
+      "url": "/medical/drugs/brands/y.json",
+      "count": 614,
+      "bytes": 105133,
+      "sha256": "fbeb4637fe63c078d087f96760e378c1f904b6dbdcf7a1a27d81fb38c8343012"
+    },
+    "z": {
+      "url": "/medical/drugs/brands/z.json",
+      "count": 7464,
+      "bytes": 1254710,
+      "sha256": "53d8aaefe2916c9b9226b47c6694c4ea61086d22ba1cbd408ab7d3066a8c6441"
+    }
+  }
+}

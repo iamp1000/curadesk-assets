@@ -1,11 +1,13 @@
 {
   "service": "Curadesk Assets",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "cdn": "cloudflare-pages",
   "datasets": {
     "drugs": {
-      "version": "1.0.1",
+      "version": "1.1.0",
       "url": "/medical/drugs/latest.json",
+      "shardsIndexUrl": "/medical/drugs/brands/index.json",
+      "shardsPattern": "/medical/drugs/brands/{bucket}.json",
       "brandsGzUrl": "/medical/drugs/brands.json.gz",
       "genericsUrl": "/medical/drugs/generics.json",
       "enrichedCsvGzUrl": "/medical/drugs/indian_pharma_catalog.csv.gz",
