@@ -1,18 +1,20 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "ready",
-  "generated_at": "2026-12-21T09:54:43Z",
+  "generated_at": "2026-12-21T10:30:32Z",
+  "cdn": "cloudflare-pages",
   "counts": {
     "brands": 249751,
     "generics": 11796,
     "legacy_csv_rows": 253973
   },
   "files": {
-    "brands": {
-      "url": "/medical/drugs/brands.json",
-      "format": "json-columnar",
-      "bytes": 42184110,
-      "sha256": "1eb929e76e32b4c6aaf6e3a395f4b93d7aaa2e67c5c7e9cc57c426612b6fbefc"
+    "brands_gz": {
+      "url": "/medical/drugs/brands.json.gz",
+      "format": "json-columnar.gz",
+      "bytes": 7365678,
+      "uncompressed_bytes": 42184110,
+      "sha256": "e4c3929d545925006e7c7eb292e73a54a54a4c30e4ac21f3ba5c568c41fb2f6e"
     },
     "generics": {
       "url": "/medical/drugs/generics.json",
@@ -26,11 +28,12 @@
       "bytes": 18324631,
       "sha256": "6e4935e670f478a9255360dbf5d748bde2c1631fe94beb57493b7c6b03424476"
     },
-    "legacy_csv": {
-      "url": "/medical/drugs/medicine_data_2.csv",
-      "format": "csv",
-      "bytes": 31807827,
-      "sha256": "c9de0182474f652b7790a85bf534d0df9bd814575fcbda7109696d0fb3bec042"
+    "legacy_csv_gz": {
+      "url": "/medical/drugs/medicine_data_2.csv.gz",
+      "format": "csv.gz",
+      "bytes": 6568099,
+      "uncompressed_bytes": 31807827,
+      "sha256": "a530b810f13120700db55f0a3e3fc938c95a076338ba3bcaf4f25a1b673a8499"
     }
   }
 }
