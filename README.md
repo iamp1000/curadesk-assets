@@ -2,7 +2,7 @@
 
 Static datasets and assets for **Curadesk** (served via static CDN with Netlify `_headers` caching rules).
 
-> **Public repository notice:** Only commit assets and datasets explicitly approved for public distribution. Never commit proprietary/licensed fonts (such as Apple SF Pro), patient data, clinic-specific inventory, secrets, or unvetted third-party datasets.
+> **Public repository notice:** Only commit assets and datasets explicitly approved for public distribution. Never commit proprietary/licensed fonts (such as Apple SF Pro), patient data, clinic-specific inventory, or secrets.
 
 ## Structure
 
@@ -15,7 +15,9 @@ curadesk-assets/
 │   ├── drugs/
 │   │   ├── latest.json
 │   │   ├── brands.json
-│   │   └── generics.json
+│   │   ├── generics.json
+│   │   ├── indian_pharma_catalog.csv.gz
+│   │   └── medicine_data_2.csv
 │   ├── terminology/
 │   └── clinical-codes/
 ├── frontend/
@@ -27,8 +29,22 @@ curadesk-assets/
     └── fonts/
 ```
 
+## Drug Datasets (`medical/drugs/`)
+
+| File | Rows / Items | Format | Size | Notes |
+| --- | --- | --- | --- | --- |
+| `latest.json` | — | JSON | < 2 KB | Metadata, counts, URLs, byte sizes, SHA-256 checksums |
+| `brands.json` | 249,751 | JSON (columnar) | 40.23 MB | Compact `{ columns, count, rows }` generated from `indian_pharma_catalog.csv.gz` |
+| `generics.json` | 11,796 | JSON array | 0.40 MB | Sorted unique active compositions |
+| `indian_pharma_catalog.csv.gz` | 249,751 | gzipped CSV | 17.48 MB | Enriched Indian pharmaceutical catalog |
+| `medicine_data_2.csv` | 253,973 | CSV | 30.58 MB | Legacy medicine dataset |
+
+### `brands.json` Column Order
+
+`["external_id", "name", "composition", "manufacturer", "price", "pack_size", "medicine_type", "dosage_form", "primary_strength", "therapeutic_class", "is_discontinued", "clinical_priority"]`
+
 ## Delivery Architecture
 
-- **Primary (Client):** IndexedDB + in-memory cache in the Curadesk web app, checking `/manifest.json` (`max-age=60`) for dataset version updates.
+- **Primary (Client):** IndexedDB + in-memory cache in the Curadesk web app, checking `/manifest.json` (`max-age=60`) and `/medical/drugs/latest.json` for dataset version/checksum updates.
 - **Static CDN:** Serves versioned public datasets, terminology, open-licensed fonts, icons, and images with CORS headers.
-- **Fallback:** Curadesk FastAPI backend backed by PostgreSQL (`medicine_catalog` with `pg_trgm`) and Redis cache (`/api/v1/medicines/search`).
+- **Fallback:** Curadesk FastAPI backend backed by PostgreSQL (`medicine_catalog` with `pg_trgm`) and Redis query cache (`/api/v1/medicines/search`).

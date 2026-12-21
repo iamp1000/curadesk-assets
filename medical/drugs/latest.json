@@ -1,8 +1,36 @@
 {
   "version": "1.0.0",
-  "status": "placeholder",
-  "generated_at": null,
-  "brands": "/medical/drugs/brands.json",
-  "generics": "/medical/drugs/generics.json",
-  "notes": "Populate with approved public drug master JSON files before enabling CDN preload."
+  "status": "ready",
+  "generated_at": "2026-12-21T09:54:43Z",
+  "counts": {
+    "brands": 249751,
+    "generics": 11796,
+    "legacy_csv_rows": 253973
+  },
+  "files": {
+    "brands": {
+      "url": "/medical/drugs/brands.json",
+      "format": "json-columnar",
+      "bytes": 42184110,
+      "sha256": "1eb929e76e32b4c6aaf6e3a395f4b93d7aaa2e67c5c7e9cc57c426612b6fbefc"
+    },
+    "generics": {
+      "url": "/medical/drugs/generics.json",
+      "format": "json-array",
+      "bytes": 420296,
+      "sha256": "cb0caa258f00f5d6553b6b93b7a9de893960cc962b13296977933f326319647e"
+    },
+    "enriched_csv_gz": {
+      "url": "/medical/drugs/indian_pharma_catalog.csv.gz",
+      "format": "csv.gz",
+      "bytes": 18324631,
+      "sha256": "6e4935e670f478a9255360dbf5d748bde2c1631fe94beb57493b7c6b03424476"
+    },
+    "legacy_csv": {
+      "url": "/medical/drugs/medicine_data_2.csv",
+      "format": "csv",
+      "bytes": 32061801,
+      "sha256": "f89c1cdea39c615151201f15a99082e83c1aac0cd41a742d0f0c3a511c87a2d7"
+    }
+  }
 }
