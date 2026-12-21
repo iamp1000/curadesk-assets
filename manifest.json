@@ -1,0 +1,12 @@
+{
+  "service": "Curadesk Assets",
+  "version": "1.0.0",
+  "datasets": {
+    "drugs": {
+      "version": "1.0.0",
+      "url": "/medical/drugs/latest.json",
+      "brandsUrl": "/medical/drugs/brands.json",
+      "genericsUrl": "/medical/drugs/generics.json"
+    }
+  }
+}

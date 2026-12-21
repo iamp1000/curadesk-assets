@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "status": "placeholder",
+  "generated_at": null,
+  "brands": "/medical/drugs/brands.json",
+  "generics": "/medical/drugs/generics.json",
+  "notes": "Populate with approved public drug master JSON files before enabling CDN preload."
+}

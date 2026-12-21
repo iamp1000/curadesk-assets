@@ -1,0 +1,25 @@
+/manifest.json
+  Cache-Control: public, max-age=60
+
+/medical/drugs/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
+
+/medical/terminology/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
+
+/medical/clinical-codes/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Access-Control-Allow-Origin: *
+  X-Content-Type-Options: nosniff
+
+/frontend/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/website/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
